@@ -1,0 +1,24 @@
+benchmarks/sandbox/providers.ts
+  h_e7759ddd73fa65 166
+benchmarks/stealth/sandbox/oci-tti.ts
+  h_e7759ddd73fa65 126
+benchmarks/stealth/sandbox/providers.ts
+  h_e7759ddd73fa65 164
+benchmarks/stealth/sandbox/sandbox-cpu-burst.bench.ts
+  h_e7759ddd73fa65 122
+benchmarks/stealth/sandbox/sandbox-reliability.providers.ts
+  h_e7759ddd73fa65 142
+benchmarks/stealth/sandbox/sizes.ts
+  h_e7759ddd73fa65 116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "35f0b25dfaad88b72144eb93248360014b7de15d",
+  "prompts": {},
+  "humans": {
+    "h_e7759ddd73fa65": {
+      "author": "MDzaja <mirkodzaja0@gmail.com>"
+    }
+  }
+}
