@@ -123,7 +123,7 @@ export const OCI_PARTICIPANTS: Record<string, OciParticipantSpec> = {
     }),
   },
   // daytona passes image through providerOptions into createParams.
-  daytona: { mechanism: 'image', resolve: image({ autoStopInterval: 15, autoDeleteInterval: 0 }) },
+  daytona: { mechanism: 'image', resolve: image({ lifecyclePolicy: { idleExpirySeconds: 900, onIdleTimeout: 'delete' } }) },
   // givemeanode requires a digest-pinned ref — resolved by the materialize script.
   sfcompute: { mechanism: 'image', resolve: artifact('sfcompute', (ref) => ({ image: ref })) },
   // buddy maps image → its `os` field; only the two Ubuntu refs are valid,

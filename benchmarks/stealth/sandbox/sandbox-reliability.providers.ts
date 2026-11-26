@@ -139,7 +139,7 @@ export const providers: ProviderConfig[] = [
     name: 'daytona',
     requiredEnvVars: ['DAYTONA_API_KEY'],
     createCompute: () => daytona({ apiKey: process.env.DAYTONA_API_KEY! }),
-    sandboxOptions: { autoStopInterval: 15, autoDeleteInterval: 0, snapshotId: 'daytona-8cpu-16gb' },
+    sandboxOptions: { image: 'node:22', resources: { cpu: 8, memory: 16, disk: 20 }, lifecyclePolicy: { idleExpirySeconds: 900, onIdleTimeout: 'delete' } },
   },
   {
     name: 'e2b',
